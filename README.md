@@ -1,4 +1,4 @@
-# 📁 Smart File Organizer
+# 📁 File Organizer App
 
 A Python-based file organization automation tool that automatically sorts files into folders based on their file extensions. The application also supports duplicate file detection, custom organization rules, undo functionality, activity logging, and both CLI and GUI interfaces.
 
